@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>飞机大战</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 游戏开始界面 -->
+        <div id="start-screen" class="screen">
+            <h1>飞机大战</h1>
+            <button id="start-btn">开始游戏</button>
+        </div>
+
+        <!-- 游戏主画布 -->
+        <canvas id="game-canvas"></canvas>
+
+        <!-- 操作按钮 -->
+        <div class="controls">
+            <button id="left-btn" class="control-btn">左移</button>
+            <button id="right-btn" class="control-btn">右移</button>
+        </div>
+
+        <!-- 复活弹窗（调整图片位置） -->
+        <div id="revive-modal" class="modal hidden">
+            <div class="modal-content">
+                <!-- 正方形图片显示 -->
+                <img src="assets/images/tp.png" alt="复活提示" class="revive-img">
+                <div class="modal-buttons">
+                    <button id="revive-btn">我已支付，立即复活</button>
+                    <button id="give-up-btn">不用了，放弃复活</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 游戏结束界面 -->
+        <div id="game-over" class="screen hidden">
+            <h2>游戏结束</h2>
+            <p>很遗憾，挑战失败！</p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
